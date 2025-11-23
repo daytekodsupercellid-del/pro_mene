@@ -1,0 +1,120 @@
+
+body {
+    background: linear-gradient(120deg, #f7f8fa 0%, #eaf3fb 100%);
+    color: #333;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    transition: background 0.5s;
+}
+
+h1 {
+    color: #3a5ca0;
+    font-size: 2.6em;
+    text-align: center;
+    margin-top: 32px;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px #eaf3fb;
+}
+
+h2 {
+    color: #4a6fa5;
+    font-size: 1.6em;
+    margin-top: 36px;
+    margin-bottom: 16px;
+    border-left: 6px solid #eaf3fb;
+    padding-left: 12px;
+    background: linear-gradient(90deg, #f0f4fa 60%, #fff 100%);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(74, 111, 165, 0.07);
+}
+
+hr {
+    border: none;
+    border-top: 1.5px solid #e0e4ea;
+    margin: 32px 0;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.circle-list {
+    list-style-type: circle;
+    padding-left: 32px;
+    font-size: 1.1em;
+    margin-bottom: 18px;
+}
+.circle-list li {
+    margin-bottom: 8px;
+    padding: 6px 0 6px 8px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+.circle-list li:hover {
+    background: #eaf3fb;
+}
+
+.highlight {
+    background: linear-gradient(90deg, #eaf3fb 60%, #f7f8fa 100%);
+    color: #2d4a6a;
+    padding: 2px 8px;
+    border-radius: 8px;
+    font-weight: 500;
+    box-shadow: 0 1px 4px rgba(74, 111, 165, 0.07);
+}
+
+a {
+    color: #4a6fa5;
+    text-decoration: none;
+    transition: color 0.2s, box-shadow 0.2s;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 2px 6px;
+}
+a:hover {
+    color: #2d4a6a;
+    box-shadow: 0 2px 8px #eaf3fb;
+    background: #eaf3fb;
+}
+
+img {
+    box-shadow: 0 4px 16px rgba(74, 111, 165, 0.13);
+    border-radius: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    max-width: 100%;
+    height: auto;
+    margin: 12px 0;
+}
+img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 24px rgba(74, 111, 165, 0.18);
+}
+
+div {
+    background: #f0f4fa;
+    border-radius: 12px;
+    padding: 16px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(74, 111, 165, 0.07);
+    transition: box-shadow 0.2s;
+}
+div:hover {
+    box-shadow: 0 6px 18px rgba(74, 111, 165, 0.13);
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.2em;
+        padding-left: 6px;
+    }
+    div {
+        padding: 10px 8px;
+    }
+    .circle-list {
+        padding-left: 16px;
+    }
+}
